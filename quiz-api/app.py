@@ -6,8 +6,11 @@ CORS(app)
 
 @app.route('/')
 def hello_world():
-	x = 'Malick'
+	x = 'Huss Huss Huss'
 	return f"Hello, {x}"
 
+@app.route('/quiz-info', methods=['GET'])
+def GetQuizInfo():
+    return {"size": 0, "scores": []}, 200
 if __name__ == "__main__":
     app.run()
